@@ -1,0 +1,299 @@
+/* ── Home Page ── */
+
+/* Stats */
+.home__stats-layout {
+  display: flex;
+  align-items: center;
+  gap: 80px;
+}
+.home__stats-left { flex: 1; }
+.home__stats-right {
+  display: grid;
+  grid-template-columns: repeat(4, 132px);
+  gap: 18px;
+  justify-content: center;
+}
+.home__stat-card {
+  width: 132px;
+  height: 132px;
+  border-radius: 50%;
+  background: var(--white);
+  box-shadow: var(--shadow-md);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.home__stat-label {
+  font-size: 12px;
+  color: var(--navy);
+  text-align: center;
+  line-height: 1.35;
+  font-weight: 700;
+}
+
+/* Departments */
+.home__dept-header {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+  margin-bottom: 32px;
+}
+.home__dept-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 16px;
+}
+.home__dept-card {
+  position: relative;
+  min-height: 132px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 24px 12px;
+  text-align: center;
+  cursor: pointer;
+  overflow: hidden;
+  transition: all 0.25s;
+}
+.home__dept-card:hover,
+.home__dept-card:focus-visible {
+  border-color: var(--navy);
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  outline: none;
+}
+.home__dept-front {
+  min-height: 84px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.home__dept-icon {
+  width: 54px;
+  height: 54px;
+  border-radius: 16px;
+  background: rgba(0, 33, 71, 0.06);
+  color: var(--navy);
+  display: grid;
+  place-items: center;
+  margin: 0 auto 10px;
+}
+.home__dept-name { font-size: 12px; font-weight: 600; color: var(--navy); }
+.home__dept-detail {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 5px;
+  padding: 12px;
+  color: var(--white);
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.22s ease, transform 0.22s ease;
+  pointer-events: none;
+}
+.home__dept-detail::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(180deg, rgba(8, 45, 89, 0.18) 0%, rgba(8, 45, 89, 0.88) 100%);
+}
+.home__dept-detail img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.home__dept-detail-title,
+.home__dept-detail-text {
+  position: relative;
+  z-index: 2;
+}
+.home__dept-detail-title {
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+.home__dept-detail-text {
+  font-size: 10px;
+  line-height: 1.35;
+  color: rgba(255, 255, 255, 0.9);
+}
+.home__dept-card:hover .home__dept-detail,
+.home__dept-card:focus-visible .home__dept-detail {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Tourism */
+.home__tourism-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+.home__tourism-imgs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+.home__tourism-img {
+  border-radius: var(--radius-md);
+  background: #dde3ee;
+  height: 160px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.home__tourism-img--tall {
+  grid-row: span 2;
+  height: 334px;
+}
+.home__tourism-img--circle { display: none; }
+.home__tourism-btns { margin-top: 24px; display: flex; gap: 12px; flex-wrap: wrap; }
+
+/* Services */
+.home__services-header {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+  margin-bottom: 26px;
+}
+
+.home__services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.home__services-card {
+  padding: 0;
+  border: 0;
+  cursor: pointer;
+  text-align: left;
+}
+
+.home__services-card-top {
+  height: 180px;
+  background: #dde3ee;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.home__services-card-body {
+  padding: 18px 18px 20px;
+}
+.home__services-card-body h3 {
+  font-family: var(--font-head);
+  font-size: 1.2rem;
+  color: var(--navy);
+  margin: 0 0 8px;
+}
+.home__services-card-body p {
+  margin: 0 0 12px;
+  color: var(--subtext);
+  line-height: 1.7;
+  font-size: 14px;
+}
+.home__services-link {
+  color: var(--red);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.home__services-actions {
+  margin-top: 16px;
+  display: flex;
+  justify-content: center;
+}
+
+/* Packages */
+.home__pkg-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: start;
+}
+.home__pkg-btn { margin-top: 24px; }
+.home__pkg-cards { display: flex; flex-direction: column; gap: 16px; }
+.home__pkg-card { display: flex; flex-direction: column; }
+.home__pkg-card-img {
+  height: 160px;
+  background: linear-gradient(135deg, var(--navy), var(--red));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 56px;
+}
+.home__pkg-card-body { padding: 20px; }
+.home__pkg-card-body h4 { font-size: 15px; font-weight: 700; color: var(--navy); margin-bottom: 8px; }
+.home__pkg-card-body p  { font-size: 13px; color: var(--subtext); line-height: 1.6; }
+.home__pkg-link {
+  display: inline-block;
+  color: var(--red);
+  font-size: 13px;
+  font-weight: 600;
+  margin-top: 8px;
+  cursor: pointer;
+}
+
+/* News */
+.home__news-header { text-align: center; margin-bottom: 40px; }
+.home__news-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+}
+.home__news-card { cursor: pointer; }
+.home__news-img {
+  border-radius: var(--radius-md);
+  height: 220px;
+  background: #dde3ee;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 72px;
+  margin-bottom: 16px;
+}
+.home__news-date  { font-size: 13px; color: var(--red); font-weight: 600; margin-bottom: 8px; }
+.home__news-title { font-size: 18px; color: var(--navy); font-weight: 700; margin-bottom: 10px; }
+.home__news-divider { width: 40px; height: 3px; background: var(--navy); margin-bottom: 10px; }
+.home__news-more  { color: var(--red); font-size: 13px; font-weight: 600; cursor: pointer; }
+
+/* Responsive */
+@media (max-width: 900px) {
+  .home__stats-layout  { flex-direction: column; gap: 40px; }
+  .home__stats-right   { grid-template-columns: repeat(2, 132px); }
+  .home__dept-grid     { grid-template-columns: repeat(3, 1fr); }
+  .home__dept-header   { grid-template-columns: 1fr; }
+  .home__services-header { grid-template-columns: 1fr; }
+  .home__tourism-layout,
+  .home__pkg-layout,
+  .home__news-grid     { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 420px) {
+  .home__stats-right {
+    grid-template-columns: repeat(2, 118px);
+    gap: 14px;
+  }
+  .home__stat-card {
+    width: 118px;
+    height: 118px;
+    padding: 14px;
+  }
+  .home__stat-label { font-size: 11px; }
+  .home__dept-grid { grid-template-columns: repeat(2, 1fr); }
+}

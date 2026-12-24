@@ -1,0 +1,165 @@
+/* src/components/ui/Cards.css */
+
+/* ── Stat Card ──────────────────────────────────────────── */
+.stat-card {
+  background: var(--color-white);
+  border-radius: var(--radius-full);
+  width: 150px;
+  height: 150px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-md);
+  text-align: center;
+  padding: 16px;
+}
+.stat-card__number {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--color-navy);
+  line-height: 1;
+}
+.stat-card__label {
+  font-size: 11px;
+  color: var(--color-gray-500);
+  margin-top: 6px;
+  line-height: 1.4;
+}
+
+/* ── Department Card ────────────────────────────────────── */
+.dept-card {
+  background: var(--color-white);
+  border: 1.5px solid var(--color-gray-200);
+  border-radius: var(--radius-md);
+  padding: 28px 16px;
+  text-align: center;
+  cursor: pointer;
+  transition: var(--transition);
+}
+.dept-card:hover {
+  border-color: var(--color-navy);
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+.dept-card__icon { font-size: 38px; margin-bottom: 12px; }
+.dept-card__name { font-size: 13px; font-weight: 600; color: var(--color-navy); }
+
+/* ── Doctor Card ────────────────────────────────────────── */
+.doctor-card {
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  padding: 28px 20px;
+  text-align: center;
+  box-shadow: var(--shadow-md);
+  transition: var(--transition);
+  border: 1px solid var(--color-gray-200);
+}
+.doctor-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+.doctor-card__avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: var(--radius-full);
+  background: var(--color-gray-200);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 46px;
+  margin: 0 auto 16px;
+  border: 3px solid var(--color-gray-300);
+  overflow: hidden;
+}
+.doctor-card__avatar img { width: 100%; height: 100%; object-fit: cover; }
+.doctor-card__name { font-size: 15px; font-weight: 700; color: var(--color-gray-900); }
+.doctor-card__specialty { font-size: 12px; color: var(--color-red); font-weight: 600; margin-top: 4px; }
+.doctor-card__exp { font-size: 12px; color: var(--color-gray-500); margin-top: 4px; }
+
+/* ── Package Card ───────────────────────────────────────── */
+.package-card {
+  background: var(--color-white);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  border-top: 3px solid var(--color-navy);
+  cursor: pointer;
+  transition: var(--transition);
+}
+.package-card:nth-child(3n+2) { border-top-color: var(--color-red); }
+.package-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); }
+.package-card__img {
+  height: 140px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 52px;
+  background: var(--color-gray-50);
+}
+.package-card__cat {
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--color-red);
+  padding: 14px 16px 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.package-card__name {
+  padding: 4px 16px 12px;
+  font-size: 14px;
+  color: var(--color-navy);
+  font-weight: 700;
+  line-height: 1.4;
+}
+.package-card__price {
+  padding: 0 16px 14px;
+  font-size: 13px;
+  color: var(--color-red);
+  font-weight: 700;
+}
+
+/* ── News Card ──────────────────────────────────────────── */
+.news-card { cursor: pointer; }
+.news-card__img {
+  border-radius: var(--radius-md);
+  height: 220px;
+  background: var(--color-gray-200);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 72px;
+  margin-bottom: 16px;
+  transition: var(--transition);
+}
+.news-card:hover .news-card__img { transform: scale(1.02); }
+.news-card__date { font-size: 13px; color: var(--color-red); font-weight: 600; margin-bottom: 8px; }
+.news-card__title { font-size: 18px; color: var(--color-navy); font-weight: 700; margin-bottom: 8px; }
+.news-card__excerpt { font-size: 14px; color: var(--color-gray-500); line-height: 1.6; }
+.news-card__divider { width: 40px; height: 3px; background: var(--color-navy); margin: 10px 0; }
+.news-card__more { color: var(--color-red); font-size: 13px; font-weight: 600; }
+
+/* ── Leader Card ────────────────────────────────────────── */
+.leader-card {
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  padding: 28px 20px;
+  text-align: center;
+  box-shadow: var(--shadow-md);
+  transition: var(--transition);
+}
+.leader-card:hover { transform: translateY(-4px); }
+.leader-card__avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: var(--radius-full);
+  background: var(--color-gray-200);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 46px;
+  margin: 0 auto 16px;
+  border: 3px solid var(--color-gray-300);
+  overflow: hidden;
+}
+.leader-card__avatar img { width: 100%; height: 100%; object-fit: cover; }
+.leader-card__name { font-size: 15px; font-weight: 700; color: var(--color-gray-900); }
+.leader-card__role { font-size: 12px; color: var(--color-red); font-weight: 600; margin-top: 4px; }

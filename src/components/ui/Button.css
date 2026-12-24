@@ -1,0 +1,49 @@
+/* src/components/ui/Button.css */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: none;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-body);
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+  white-space: nowrap;
+}
+
+/* Sizes */
+.btn--sm  { padding: 8px 20px;  font-size: 13px; }
+.btn--md  { padding: 12px 28px; font-size: 14px; }
+.btn--lg  { padding: 15px 36px; font-size: 16px; }
+
+/* Variants */
+.btn--primary {
+  background: linear-gradient(135deg, var(--color-navy), var(--color-red));
+  color: var(--color-white);
+  box-shadow: 0 4px 14px rgba(192, 25, 44, 0.25);
+}
+.btn--primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(192, 25, 44, 0.35);
+}
+
+.btn--outline {
+  background: transparent;
+  color: var(--color-navy);
+  border: 2px solid var(--color-navy);
+}
+.btn--outline:hover {
+  background: var(--color-navy);
+  color: var(--color-white);
+}
+
+.btn--ghost {
+  background: transparent;
+  color: var(--color-red);
+  padding-left: 0;
+  padding-right: 0;
+}
+.btn--ghost:hover { opacity: 0.75; }

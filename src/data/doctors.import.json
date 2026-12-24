@@ -1,0 +1,1145 @@
+[
+  {
+    "id": 114,
+    "name": "BRIG (R) PROF. DR. ISHFAQ AHMED",
+    "spec": "NEUROSURGEON",
+    "branch": "CCIH Islamabad",
+    "opdDays": "",
+    "time": "",
+    "fee": "",
+    "photo": "/doctors/doctors pics/brig-prof-ishfaq-ahmed.jpeg",
+    "featured": true,
+    "bio": "Brig (R) Prof. Dr. Ishfaq Ahmed is a highly experienced and senior Neurosurgeon practicing in Islamabad with over 42 years of expertise. He has served as Consultant Neurosurgeon in the Pakistan Armed Forces since 1996, was former Head of Neurosurgery at Combined Military Hospital (CMH) Rawalpindi, and is currently Professor of Neurosurgery at Yusra Medical College. He specializes in brain tumors, spinal surgeries, disc problems, head injuries, stroke, epilepsy, migraine, and complex neurological procedures.",
+    "certification": "MBBS (King Edward Medical College, Lahore), FCPS (Surgery), and FACS (USA)."
+  },
+  {
+    "id": 1,
+    "name": "DR. JAI KRISHIN",
+    "spec": "PEDIATRIC SPECIALIST",
+    "branch": "CDC G8",
+    "opdDays": "",
+    "time": "",
+    "fee": "2500/-",
+    "photo": "/doctors/doctors pics/dr jai krishin.png"
+  },
+  {
+    "id": 2,
+    "name": "DR. UBAID ULLAH KHAN",
+    "spec": "PEADS SURGEON",
+    "branch": "CDC G8",
+    "opdDays": "MONDAY TO SUNDAY",
+    "time": "09.00 AM TO 10.00 PM",
+    "fee": "2000/-",
+    "photo": null
+  },
+  {
+    "id": 3,
+    "name": "DR. MANSUR EJAZ SHEIKH",
+    "spec": "PEADS UROLOGIST",
+    "branch": "CDC G8",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "05.00 PM TO 08.00 PM",
+    "fee": "2500/-",
+    "photo": null
+  },
+  {
+    "id": 4,
+    "name": "DR. BASHARAT HUSSSAIN",
+    "spec": "ORTHOPEDIC SURGEON",
+    "branch": "CDC G8",
+    "opdDays": "MONDAY TO FRIDAY",
+    "time": "03.00 PM TO 06.00 PM",
+    "fee": "2500/-",
+    "photo": null
+  },
+  {
+    "id": 5,
+    "name": "DR. GHULAM RASOOL WANI",
+    "spec": "ORTHOPEDIC SURGEON",
+    "branch": "CDC G8",
+    "opdDays": "MONDAY TO FRIDAY",
+    "time": "06.00 PM TO 08.00 PM",
+    "fee": "2500/-",
+    "photo": "/doctors/doctors pics/dr.ghulam rasool wani.png"
+  },
+  {
+    "id": 6,
+    "name": "DR. ARSLAN SHARIF MALIK",
+    "spec": "GENERAL & LAPAROSCOPIC SURGEON",
+    "branch": "CDC G8",
+    "opdDays": "MONDAY TO FRIDAY",
+    "time": "11.00 AM TO 02.00 PM",
+    "fee": "3000/-",
+    "photo": null
+  },
+  {
+    "id": 7,
+    "name": "DR. ADIL SHAFI",
+    "spec": "GENERAL LAPAROSCOPIC & BARIATRIC SURGEON",
+    "branch": "CDC G8",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "03.30 PM TO 05.30 PM",
+    "fee": "3000/-",
+    "photo": null
+  },
+  {
+    "id": 8,
+    "name": "DR. IFTIKHAR AHMED",
+    "spec": "GENERAL LAPAROSCOPIC & BARIATRIC SURGEON",
+    "branch": "CDC G8",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "04.00 PM TO 10.00 PM",
+    "fee": "2500/-",
+    "photo": "/doctors/doctors pics/dr.iftikhar ahmed.png"
+  },
+  {
+    "id": 9,
+    "name": "DR. WASEEM ANWER MIR",
+    "spec": "NEURO SURGEON",
+    "branch": "CDC G8",
+    "opdDays": "THURSDAY TO FRIDAY",
+    "time": "07.00 PM TO 09.00 PM",
+    "fee": "2000/-",
+    "photo": null
+  },
+  {
+    "id": 10,
+    "name": "DR. MUSHTAQ SHAMS",
+    "spec": "NEURO SURGEON",
+    "branch": "CDC G8",
+    "opdDays": "SATURDAY",
+    "time": "02.00 PM TO 05.00 PM",
+    "fee": "3000/-",
+    "photo": null
+  },
+  {
+    "id": 11,
+    "name": "DR. ZAKIR JAN",
+    "spec": "NEUROLOGIST",
+    "branch": "CDC G8",
+    "opdDays": "MONDAY TO FRIDAY",
+    "time": "06.00 PM TO 09.00 PM",
+    "fee": "2000/-",
+    "photo": null
+  },
+  {
+    "id": 12,
+    "name": "DR. JAMILA KHAN",
+    "spec": "GASTROENTEROLOGIST",
+    "branch": "CDC G8",
+    "opdDays": "MON-TUE-WED-FRI-SAT",
+    "time": "06.30 PM TO 08.00 PM",
+    "fee": "2500/-",
+    "photo": null
+  },
+  {
+    "id": 13,
+    "name": "DR. SANA ULLAH KHAN",
+    "spec": "GASTROENTEROLOGIST",
+    "branch": "CDC G8",
+    "opdDays": "MONDAY TO FRIDAY",
+    "time": "01.00 PM TO 03.00 PM",
+    "fee": "2500/-",
+    "photo": "/doctors/doctors pics/dr.sana ullah.png"
+  },
+  {
+    "id": 14,
+    "name": "DR. SHAFAQ",
+    "spec": "CONSULTANT GYNECOLOGIST",
+    "branch": "CDC G8",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "10.00 AM TO 10.00 PM",
+    "fee": "2500/-",
+    "photo": null
+  },
+  {
+    "id": 15,
+    "name": "DR. FAYYAZ ALI BANGASH",
+    "spec": "CONSULTANT UROLOGIST",
+    "branch": "CDC G8",
+    "opdDays": "MONDAY TO FRIDAY",
+    "time": "06.00 PM TO 07.00 PM",
+    "fee": "3000/-",
+    "photo": null
+  },
+  {
+    "id": 16,
+    "name": "DR. NAEEM ULLAH",
+    "spec": "CONSULTANT UROLOGIST",
+    "branch": "CDC G8",
+    "opdDays": "MONDAY TO FRIDAY",
+    "time": "05.00 PM TO 07.00 PM",
+    "fee": "2500/-",
+    "photo": null
+  },
+  {
+    "id": 17,
+    "name": "DR. AMJAD SALEEM",
+    "spec": "CONSULTANT UROLOGIST",
+    "branch": "CDC G8",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "02.00 PM TO 06.00 PM",
+    "fee": "2500/-",
+    "photo": null
+  },
+  {
+    "id": 18,
+    "name": "DR. MIAN ASIF MUJTABA",
+    "spec": "MEDICAL SPECIALIST",
+    "branch": "CDC G8",
+    "opdDays": "MONDAY TO FRIDAY",
+    "time": "07.00 PM TO 09.00 PM",
+    "fee": "3000/-",
+    "photo": "/doctors/doctors pics/dr.asif mujtaba.png"
+  },
+  {
+    "id": 19,
+    "name": "DR. MUHAMMAD ALI KHALID",
+    "spec": "MEDICAL SPECIALIST",
+    "branch": "CDC G8",
+    "opdDays": "MONDAY TO FRIDAY",
+    "time": "07.00 PM TO 09.00 PM",
+    "fee": "3000/-",
+    "photo": "/doctors/doctors pics/dr.muhammad ali khalid.png"
+  },
+  {
+    "id": 20,
+    "name": "DR. M IQBAL",
+    "spec": "PSYCHIATRIST",
+    "branch": "CDC G8",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "05.30 PM TO 09.00 PM",
+    "fee": "2000/-",
+    "photo": "/doctors/doctors pics/dr m.iqbal.png"
+  },
+  {
+    "id": 21,
+    "name": "DR. SHUMAILA ZANIB",
+    "spec": "PSYCHIATRIST",
+    "branch": "CDC G8",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "09.00 AM TO 10.00 PM",
+    "fee": "2000/-",
+    "photo": null
+  },
+  {
+    "id": 22,
+    "name": "DR. QURRAH - TUL-AIN",
+    "spec": "CLINICAL PSYCHOLOGIST/ SPEECH THERAPIST",
+    "branch": "CDC G8",
+    "opdDays": "MONDAY TO SUNDAY",
+    "time": "12.00 PM TO 09.00 PM",
+    "fee": "2000/-",
+    "photo": null
+  },
+  {
+    "id": 23,
+    "name": "DR. MAHNOOR JADOON",
+    "spec": "PHYCOLOGIST",
+    "branch": "CDC G8",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "09.00 AM TO 02.00 PM",
+    "fee": "4000/-",
+    "photo": "/doctors/doctors pics/dr.mahnoor jadoon.png"
+  },
+  {
+    "id": 24,
+    "name": "DR. AFZAL SIDDIQUE",
+    "spec": "VASCULAR SURGEON",
+    "branch": "CDC G8",
+    "opdDays": "WEDNESDAY",
+    "time": "04.00 PM TO 06.00 PM",
+    "fee": "3000/-",
+    "photo": null
+  },
+  {
+    "id": 25,
+    "name": "DR. ZAWAR ALI",
+    "spec": "ALLERGIST AND IMMUNOLOGIST",
+    "branch": "CDC G8",
+    "opdDays": "MONDAY TO FRIDAY",
+    "time": "10.00 AM TO 01.00 PM",
+    "fee": "3000/-",
+    "photo": "/doctors/doctors pics/de zawar ali.png"
+  },
+  {
+    "id": 26,
+    "name": "DR. RIAZ KHAN MARWAT",
+    "spec": "CONSULTANT DERMATOLOGIST",
+    "branch": "CDC G8",
+    "opdDays": "MONDAY TO FRIDAY",
+    "time": "05.30 PM TO 06.30 PM",
+    "fee": "3000/-",
+    "photo": "/doctors/doctors pics/dr.riaz marwat khan.png"
+  },
+  {
+    "id": 27,
+    "name": "DR. FAZAL AKBAR",
+    "spec": "PULMONOLOGIST",
+    "branch": "CDC G8",
+    "opdDays": "MONDAY TO FRIDAY",
+    "time": "04.00 PM TO 07.00 PM",
+    "fee": "2500/-",
+    "photo": "/doctors/doctors pics/dr.fazal akbar.png"
+  },
+  {
+    "id": 28,
+    "name": "DR JUNAID AHMAD",
+    "spec": "PHYSIOTHERAPIST",
+    "branch": "CDC G8",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "03.00 PM TO 09.00 PM",
+    "fee": "2500/-",
+    "photo": null
+  },
+  {
+    "id": 29,
+    "name": "DR. SARFAZ KHAN",
+    "spec": "PHYSIOTHERAPIST",
+    "branch": "CDC G8",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "10.00 AM TO 01.00 PM",
+    "fee": "2500/-",
+    "photo": null
+  },
+  {
+    "id": 30,
+    "name": "DR. ISMAIL HAMDAN",
+    "spec": "ENT SPECIALIST",
+    "branch": "CDC G8",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "04.00 PM TO 06.00 PM",
+    "fee": "2500/-",
+    "photo": null
+  },
+  {
+    "id": 31,
+    "name": "DR. ZIA ULLAH EHSAN KAKAR",
+    "spec": "RHEUMATOLOGIST",
+    "branch": "CDC G8",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "03.00 PM TO 05.00 PM",
+    "fee": "3000/-",
+    "photo": null
+  },
+  {
+    "id": 32,
+    "name": "DR SHANIA SHAFI",
+    "spec": "CHIROPRACTOR",
+    "branch": "CDC G8",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "03:00 PM TO 08:00 PM",
+    "fee": "2000/-",
+    "photo": null
+  },
+  {
+    "id": 33,
+    "name": "DR AGHA EBRAHIM",
+    "spec": "CHIROPRACTOR",
+    "branch": "CDC G8",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "03:00 PM TO 08:00 PM",
+    "fee": "2000/-",
+    "photo": null
+  },
+  {
+    "id": 34,
+    "name": "DR. SARFARAZ KHAN",
+    "spec": "ENDOCRINOLOGIST",
+    "branch": "CDC G8",
+    "opdDays": "MONDAY TO FRIDAY",
+    "time": "04.00 PM TO 05.00 PM",
+    "fee": "3000/-",
+    "photo": null
+  },
+  {
+    "id": 35,
+    "name": "DR. TARIQ SAEED",
+    "spec": "RADIOLOGIST",
+    "branch": "CDC G8",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "04.00 PM TO 09.00 PM",
+    "fee": "2500/-",
+    "photo": null
+  },
+  {
+    "id": 36,
+    "name": "DR AGHA SAMI",
+    "spec": "RADIOLOGIST",
+    "branch": "CDC G8",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "04.00 PM TO 09.00 PM",
+    "fee": "2500/-",
+    "photo": null
+  },
+  {
+    "id": 37,
+    "name": "DR KIRAN AJAZ",
+    "spec": "RADIOLOGIST",
+    "branch": "CDC G8",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "02.00 PM TO 04.30 PM",
+    "fee": "2500/-",
+    "photo": null
+  },
+  {
+    "id": 38,
+    "name": "DR SUMIRA BATOOL",
+    "spec": "RADIOLOGIST",
+    "branch": "CDC G8",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "10.00 AM TO 03.00 PM",
+    "fee": "2500/-",
+    "photo": null
+  },
+  {
+    "id": 39,
+    "name": "DR NIVEEN ASHIR",
+    "spec": "PATHOLOGIST",
+    "branch": "CDC G8",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "09.00 AM TO 01.00 PM",
+    "fee": "2500/-",
+    "photo": null
+  },
+  {
+    "id": 40,
+    "name": "DR HIDAYAT ULLAH KHATTAK",
+    "spec": "CARDIOLOGIST",
+    "branch": "CDC G8",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "05.00 PM TO 07.00 PM",
+    "fee": "2500/-",
+    "photo": null
+  },
+  {
+    "id": 41,
+    "name": "DR ASIF NAWAZ",
+    "spec": "CARDIOLOGIST",
+    "branch": "CDC G8",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "08.00 AM TO 10.00 PM",
+    "fee": "2500/-",
+    "photo": null
+  },
+  {
+    "id": 42,
+    "name": "DR AZIZ AHMED",
+    "spec": "CARDIOLOGIST",
+    "branch": "CDC G8",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "08.00 AM TO 10.00 PM",
+    "fee": "2000/-",
+    "photo": null
+  },
+  {
+    "id": 43,
+    "name": "DR MIR IBRAR",
+    "spec": "AUDIOMETRY",
+    "branch": "CDC G8",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "08.00 AM TO 10.00 PM",
+    "fee": "2500/-",
+    "photo": null
+  },
+  {
+    "id": 44,
+    "name": "DR IJAZ AHMED",
+    "spec": "FAMILY PHYSICIAN",
+    "branch": "Tabibi Medical Centre",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "12.00 PM TO 11.00 PM",
+    "fee": "1000/-",
+    "photo": null
+  },
+  {
+    "id": 45,
+    "name": "DR M TASLEEM SWATI",
+    "spec": "GENERAL SURGEON",
+    "branch": "Tabibi Medical Centre",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "09.00 AM TO ONWARD",
+    "fee": "2000/-",
+    "photo": null
+  },
+  {
+    "id": 46,
+    "name": "DR IFTIKHAR",
+    "spec": "GENERAL SURGEON",
+    "branch": "Tabibi Medical Centre",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "11.00 AM TO 06.00 PM",
+    "fee": "2500/-",
+    "photo": null
+  },
+  {
+    "id": 47,
+    "name": "DR ASAD SAMI",
+    "spec": "GENERAL SURGEON",
+    "branch": "Tabibi Medical Centre",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "06.00 PM TO 08.00 PM",
+    "fee": "2000/-",
+    "photo": null
+  },
+  {
+    "id": 48,
+    "name": "DR AYESHA SAEED",
+    "spec": "ENT",
+    "branch": "Tabibi Medical Centre",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "06.00 PM TO 08.00 PM",
+    "fee": "2000/-",
+    "photo": null
+  },
+  {
+    "id": 49,
+    "name": "DR BEHRZAR AMEENA",
+    "spec": "GYNECOLOGIST",
+    "branch": "Tabibi Medical Centre",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "11.00 AM TO 01.00 PM",
+    "fee": "2000/-",
+    "photo": null
+  },
+  {
+    "id": 50,
+    "name": "DR ISMAIL HAMDAN",
+    "spec": "ENT",
+    "branch": "Tabibi Medical Centre",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "06.00 PM TO 07.30 PM",
+    "fee": "2000/-",
+    "photo": null
+  },
+  {
+    "id": 51,
+    "name": "DR BASHRAT",
+    "spec": "ORTHOPEDICS",
+    "branch": "Tabibi Medical Centre",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "05.00 PM TO 07.00 PM",
+    "fee": "2000/-",
+    "photo": null
+  },
+  {
+    "id": 52,
+    "name": "DR NASIR",
+    "spec": "ORTHOPEDICS",
+    "branch": "Tabibi Medical Centre",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "05.00 PM TO 07.00 PM",
+    "fee": "2000/-",
+    "photo": null
+  },
+  {
+    "id": 53,
+    "name": "DR RAZA UL HASSAN",
+    "spec": "UROLOGIST",
+    "branch": "Tabibi Medical Centre",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "06.00 PM TO 08.00 PM",
+    "fee": "2000/-",
+    "photo": null
+  },
+  {
+    "id": 54,
+    "name": "DR AMJID SALEEM",
+    "spec": "UROLOGIST",
+    "branch": "Tabibi Medical Centre",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "11.00 PM TO 01.00 PM",
+    "fee": "3000/-",
+    "photo": null
+  },
+  {
+    "id": 55,
+    "name": "DR AHSAN HASSAN",
+    "spec": "DERMATOLOGIST",
+    "branch": "Tabibi Medical Centre",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "05.00 PM TO 07.00 PM",
+    "fee": "2000/-",
+    "photo": null
+  },
+  {
+    "id": 56,
+    "name": "DR SABIHA NASIR",
+    "spec": "GYNACOLOGIST",
+    "branch": "Tabibi Medical Centre",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "06.00 PM TO 08.30 PM",
+    "fee": "2000/-",
+    "photo": null
+  },
+  {
+    "id": 57,
+    "name": "DR SADIQ BIN WAKEEL",
+    "spec": "PHYSIOTHERAPIST",
+    "branch": "Tabibi Medical Centre",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "11.00 AM TO 08.00 PM",
+    "fee": "2000/-",
+    "photo": null
+  },
+  {
+    "id": 58,
+    "name": "DR TRIQ",
+    "spec": "MEDICAL SPECIALIST",
+    "branch": "Tabibi Medical Centre",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "06.00 PM TO 08.00 PM",
+    "fee": "2000/-",
+    "photo": null
+  },
+  {
+    "id": 59,
+    "name": "DR HAZRAT ULLAH",
+    "spec": "PEADS SURGEON",
+    "branch": "Tabibi Medical Centre",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "11.00 AM TO 01.00 PM",
+    "fee": "2500/-",
+    "photo": null
+  },
+  {
+    "id": 60,
+    "name": "DR ZAID UMAR",
+    "spec": "PUMONOLIGIST",
+    "branch": "Tabibi Medical Centre",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "06.00 PM TO 08.00 PM",
+    "fee": "2500/-",
+    "photo": null
+  },
+  {
+    "id": 61,
+    "name": "DR IMTIAZ AHMED PIRACHA",
+    "spec": "PULMONOLOGIST",
+    "branch": "CDC BLUE AREA BRANCH",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "06:00 PM TO 08:00 PM",
+    "fee": "2000/-",
+    "photo": null
+  },
+  {
+    "id": 62,
+    "name": "DR NAEEMULLAH",
+    "spec": "UROGOLIST AND INFERTILITY",
+    "branch": "CDC BLUE AREA BRANCH",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "03:00 PM TO 05:00 PM",
+    "fee": "2500/-",
+    "photo": null
+  },
+  {
+    "id": 63,
+    "name": "DR NAEEM HAIDER",
+    "spec": "NEURO SURGEON",
+    "branch": "CDC BLUE AREA BRANCH",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "11:00 AM TO 01:00 PM",
+    "fee": "2000/-",
+    "photo": null
+  },
+  {
+    "id": 64,
+    "name": "DR ADIL SAIDULLAH",
+    "spec": "ORTHOPADIC SURGEON",
+    "branch": "CDC BLUE AREA BRANCH",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "02:00 PM TO 04:00 PM",
+    "fee": "2500/-",
+    "photo": "/doctors/doctors pics/dr.adil saidullah.png"
+  },
+  {
+    "id": 65,
+    "name": "DR ANWAR UL HAQ",
+    "spec": "PSYCHIATRIST",
+    "branch": "CDC BLUE AREA BRANCH",
+    "opdDays": "TUESDAY & WEDNESDAY",
+    "time": "11:00AM TO 12:00 PM",
+    "fee": "2500/-",
+    "photo": null
+  },
+  {
+    "id": 66,
+    "name": "DR GOHAR KHAN",
+    "spec": "CONSULTANT DIABETOLOGIST",
+    "branch": "CDC BLUE AREA BRANCH",
+    "opdDays": "MONDAY TO FRIDAY",
+    "time": "01:00 PM TO 03:00 PM",
+    "fee": "3000/-",
+    "photo": null
+  },
+  {
+    "id": 67,
+    "name": "DR SHEEBA NOREEN",
+    "spec": "GYNECOLOGIST & OBSTERTRICIAN",
+    "branch": "CDC BLUE AREA BRANCH",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "03:00 PM TO 05:00 PM",
+    "fee": "2000/-",
+    "photo": null
+  },
+  {
+    "id": 68,
+    "name": "DR NASIR KHAN",
+    "spec": "CONSULTANT SPEECH THERAPIST",
+    "branch": "CDC BLUE AREA BRANCH",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "03:00 PM TO 05:00 PM",
+    "fee": "2000/-",
+    "photo": null
+  },
+  {
+    "id": 69,
+    "name": "DR HAFIZ SAJJAD AHMED",
+    "spec": "FAMILY PHYSICIAN",
+    "branch": "CDC BLUE AREA BRANCH",
+    "opdDays": "TUESDAY &THURSDAY",
+    "time": "11:00 AM TO 01:00 PM",
+    "fee": "2000/-",
+    "photo": null
+  },
+  {
+    "id": 70,
+    "name": "DR HUMAIRA SIKANDER",
+    "spec": "GYNECOLOGIST,OBSTETRICIAN",
+    "branch": "CDC BLUE AREA BRANCH",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "10:00 AM TO 11:00 AM",
+    "fee": "2000/-",
+    "photo": null
+  },
+  {
+    "id": 71,
+    "name": "DR MAHNOOR",
+    "spec": "PHYSIOTHERAPIST",
+    "branch": "CDC BLUE AREA BRANCH",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "04:00 PM TO 06:00 PM",
+    "fee": "2500/-",
+    "photo": null
+  },
+  {
+    "id": 72,
+    "name": "DR ARSALAN RIAZ",
+    "spec": "ORTHOPEDIC SURGEON",
+    "branch": "CDC BLUE AREA BRANCH",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "04:00 PM TO 06:00 PM",
+    "fee": "2000/-",
+    "photo": "/doctors/doctors pics/dr.arsalan riaz.png"
+  },
+  {
+    "id": 73,
+    "name": "DR MUHIB UR REHMAN",
+    "spec": "NEURO SURGEON",
+    "branch": "CDC BLUE AREA BRANCH",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "11:00 AM TO 01:00 PM",
+    "fee": "2000/-",
+    "photo": null
+  },
+  {
+    "id": 74,
+    "name": "DR S.JAWAD AKHTER GILANI",
+    "spec": "ONCOLOGIST",
+    "branch": "CDC BLUE AREA BRANCH",
+    "opdDays": "TUESDAY - WEDNESDAY",
+    "time": "10:00 AM TO 01:00 PM",
+    "fee": "3000/-",
+    "photo": null
+  },
+  {
+    "id": 75,
+    "name": "DR MUZAMIL KOUSAR",
+    "spec": "NEONATOLOGIST",
+    "branch": "CDC BLUE AREA BRANCH",
+    "opdDays": "TUESDAY-SATURDAY",
+    "time": "03:00 PM TO 05:00 PM",
+    "fee": "2000/-",
+    "photo": null
+  },
+  {
+    "id": 76,
+    "name": "DR. HASEEB UR REHMAN",
+    "spec": "DIETITIAN",
+    "branch": "CDC I-10",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "12:00 PM TO 09:00 PM",
+    "fee": "3000/-",
+    "photo": null
+  },
+  {
+    "id": 77,
+    "name": "DR. SANA SULTAN",
+    "spec": "DENTIST",
+    "branch": "CDC I-10",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "09.00 AM TO 03.00 PM",
+    "fee": "500/-",
+    "photo": null
+  },
+  {
+    "id": 78,
+    "name": "DR. ARSHI NISAR",
+    "spec": "FAMILY PHYSICIAN",
+    "branch": "CDC I-10",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "03.00 PM TO 09.00 PM",
+    "fee": "1000/-",
+    "photo": "/doctors/doctors pics/dr arshi nisar.png"
+  },
+  {
+    "id": 79,
+    "name": "DR. MUHAMMAD",
+    "spec": "FAMILY PHYSICIAN",
+    "branch": "CDC I-10",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "04.00 PM TO 10.00 PM",
+    "fee": "1500/-",
+    "photo": null
+  },
+  {
+    "id": 80,
+    "name": "DR. OMER NABI",
+    "spec": "ORTHO",
+    "branch": "CDC I-10",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "06.00 PM TO 08.00 PM",
+    "fee": "2500/-",
+    "photo": "/doctors/doctors pics/dr .omer nabi.png"
+  },
+  {
+    "id": 81,
+    "name": "DR. ZIA ULLAH",
+    "spec": "FAMILY PHYSICIAN",
+    "branch": "CDC I-10",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "05:30PM TO 07:00 PM",
+    "fee": "1500/-",
+    "photo": null
+  },
+  {
+    "id": 82,
+    "name": "DR. HANIF UR REHMAN",
+    "spec": "PHYSIOTHERAPIST",
+    "branch": "CDC I-10",
+    "opdDays": "THURSDAY TO SATURDAY",
+    "time": "04:00 PM TO 09:00PM",
+    "fee": "2000/-",
+    "photo": "/doctors/doctors pics/dr hanif ur rehman.png"
+  },
+  {
+    "id": 83,
+    "name": "DR. UMER MALIK",
+    "spec": "DIBE",
+    "branch": "CDC I-10",
+    "opdDays": "MONDAY,THURSDAY ,FRI",
+    "time": "06:00 PM TO 08:00 PM",
+    "fee": "2500/-",
+    "photo": null
+  },
+  {
+    "id": 84,
+    "name": "DR. KIRAN RASHEED",
+    "spec": "DENTIST",
+    "branch": "CDC I-10",
+    "opdDays": "FRIDAY",
+    "time": "04.00 PM TO 06.00 PM",
+    "fee": "2000/-",
+    "photo": null
+  },
+  {
+    "id": 85,
+    "name": "DR. SADAF IMRAN",
+    "spec": "DENTIST",
+    "branch": "CDC I-10",
+    "opdDays": "MONDAY TO FRIDAY",
+    "time": "06.00 PM TO 08.00 PM",
+    "fee": "1000/-",
+    "photo": null
+  },
+  {
+    "id": 86,
+    "name": "DR. TEHMINA NAZIR",
+    "spec": "RADIOLOGIST",
+    "branch": "CDC I-10",
+    "opdDays": "MONDAY TO FRIDAY",
+    "time": "06.00 PM TO 07.00 PM",
+    "fee": "2800/-",
+    "photo": null
+  },
+  {
+    "id": 87,
+    "name": "DR. TEHMINA KANWAL",
+    "spec": "GYNEA",
+    "branch": "CDC I-10",
+    "opdDays": "TUE,THU,SAT",
+    "time": "06.00 PM TO 09.00 PM",
+    "fee": "2500/-",
+    "photo": "/doctors/doctors pics/dr tehmina kanwal.png"
+  },
+  {
+    "id": 88,
+    "name": "DR. JAVERIA SHAHZADI",
+    "spec": "PHYSIOTHERAPIST",
+    "branch": "CDC I-10",
+    "opdDays": "MONDAY TO FRIDAY",
+    "time": "10.00 AM TO 02.00 PM",
+    "fee": "1500/-",
+    "photo": null
+  },
+  {
+    "id": 89,
+    "name": "DR. AWAIS KHAN",
+    "spec": "DERMATOLOGIST",
+    "branch": "CDC I-10",
+    "opdDays": "MONDAY TO FRIDAY",
+    "time": "08:00 PM TO 09:00 PM",
+    "fee": "2000/-",
+    "photo": null
+  },
+  {
+    "id": 90,
+    "name": "DR. SABA HUSSAIN",
+    "spec": "DIETITIAN",
+    "branch": "CDC I-10",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "03:30 PM TO 05:00 PM",
+    "fee": "3000/-",
+    "photo": null
+  },
+  {
+    "id": 91,
+    "name": "DR. MAHNOOR ALAM",
+    "spec": "PHYSIOTHERAPIST",
+    "branch": "CDC I-10",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "01:00 PM TO 04:00 PM",
+    "fee": "2000/-",
+    "photo": "/doctors/doctors pics/dr.mahnoor alam.png"
+  },
+  {
+    "id": 92,
+    "name": "DR. ZAIBA SHOUKAT",
+    "spec": "CLINICAL PSYCHOLOGY",
+    "branch": "CDC I-10",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "10:00 AM TO 02:00 PM",
+    "fee": "2000/-",
+    "photo": "/doctors/doctors pics/dr zaiba shoukat.png"
+  },
+  {
+    "id": 93,
+    "name": "DR MUHAMMAD REHMAN",
+    "spec": "ORTHOPEDIC",
+    "branch": "HM CDC",
+    "opdDays": "MON TO SATURDAY",
+    "time": "05:00 PM - 07:00 PM",
+    "fee": "2500/-",
+    "photo": null
+  },
+  {
+    "id": 94,
+    "name": "DR ASAD ULLAH BURKI",
+    "spec": "ORTHOPEDIC SURGEON",
+    "branch": "HM CDC",
+    "opdDays": "WED TO SATURDAY",
+    "time": "03:00 PM - 05:00 PM",
+    "fee": "2500/-",
+    "photo": "/doctors/doctors pics/Dr,Asad ullah burki.png"
+  },
+  {
+    "id": 95,
+    "name": "DR ZAHID HUSSAIN",
+    "spec": "PULMONOLOGIST",
+    "branch": "HM CDC",
+    "opdDays": "MON TO SATURDAY",
+    "time": "05:00 PM - 09:00 PM",
+    "fee": "2500/-",
+    "photo": "/doctors/doctors pics/dr zahid hussain.png"
+  },
+  {
+    "id": 96,
+    "name": "DR ABDUL SALAM WAZIR",
+    "spec": "PEDIATRIC CARDIOLOGIST",
+    "branch": "HM CDC",
+    "opdDays": "MON TO FRIDAY",
+    "time": "05:00 PM - 06:00 PM",
+    "fee": "2000/-",
+    "photo": null
+  },
+  {
+    "id": 97,
+    "name": "DR IZAZ ALI KHAN",
+    "spec": "ADULT CARDIOLOGIST",
+    "branch": "HM CDC",
+    "opdDays": "MON TO SATURDAY",
+    "time": "06:00 PM - 08:00 PM",
+    "fee": "2000/-",
+    "photo": null
+  },
+  {
+    "id": 98,
+    "name": "DR INAYAT ULLAH",
+    "spec": "CHILD SPECIALIST",
+    "branch": "HM CDC",
+    "opdDays": "MON TO SUNDAY",
+    "time": "10:00 AM - 11:00 AM",
+    "fee": "2000/-",
+    "photo": null
+  },
+  {
+    "id": 99,
+    "name": "DR MALIK QAISAR AWAN",
+    "spec": "CHILD SPECIALIST",
+    "branch": "HM CDC",
+    "opdDays": "MON TO SUNDAY",
+    "time": "06:00 PM - 08:00 PM",
+    "fee": "2000/-",
+    "photo": null
+  },
+  {
+    "id": 100,
+    "name": "DR SHANZE KHAN",
+    "spec": "DERMATOLOGIST",
+    "branch": "HM CDC",
+    "opdDays": "WED TO THURSDAY",
+    "time": "03:00 PM - 08:00 PM",
+    "fee": "2000/-",
+    "photo": null
+  },
+  {
+    "id": 101,
+    "name": "DR SIDRA MASOOD",
+    "spec": "DERMATOLOGIST",
+    "branch": "HM CDC",
+    "opdDays": "MON TO SUNDAY",
+    "time": "05:00 PM - 10:00 PM",
+    "fee": "2000/-",
+    "photo": null
+  },
+  {
+    "id": 102,
+    "name": "DR AYESHA ISRAR",
+    "spec": "FAMILY PHYSICIAN & GYNECOLOGIST",
+    "branch": "HM CDC",
+    "opdDays": "MON TO SATURDAY",
+    "time": "04:00 PM - 09:00 PM",
+    "fee": "2000/-",
+    "photo": "/doctors/doctors pics/dr.ayesha israr.png"
+  },
+  {
+    "id": 103,
+    "name": "DR MARIA TASNEM",
+    "spec": "GYNECOLOGIST",
+    "branch": "HM CDC",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "04:00 PM - 10:00 PM",
+    "fee": "2500/-",
+    "photo": null
+  },
+  {
+    "id": 104,
+    "name": "DR MARIA TARIQ",
+    "spec": "GYNECOLOGIST",
+    "branch": "HM CDC",
+    "opdDays": "MON TO SATURDAY",
+    "time": "03:00 PM - 05:00 PM",
+    "fee": "3000/-",
+    "photo": "/doctors/doctors pics/dr maria tariq.png"
+  },
+  {
+    "id": 105,
+    "name": "DR ISMAIL YOUNIS",
+    "spec": "ENT SPECIALIST",
+    "branch": "HM CDC",
+    "opdDays": "MON TO SATURDAY",
+    "time": "04:00 PM - 06:00 PM",
+    "fee": "2000/-",
+    "photo": null
+  },
+  {
+    "id": 106,
+    "name": "DR AIMAL KHAN",
+    "spec": "GENERAL PHYSICIAN",
+    "branch": "HM CDC",
+    "opdDays": "MON TO SATURDAY",
+    "time": "09:00 PM - 10:00 PM",
+    "fee": "2000/-",
+    "photo": "/doctors/doctors pics/dr.aimal khan.png"
+  },
+  {
+    "id": 107,
+    "name": "DR RAZA UL HASSAN",
+    "spec": "UROLOGIST",
+    "branch": "HM CDC",
+    "opdDays": "MON TO SATURDAY",
+    "time": "05:00 PM - 10:00 PM",
+    "fee": "2500/-",
+    "photo": null
+  },
+  {
+    "id": 108,
+    "name": "DR NIAZ AHMED KHAN",
+    "spec": "NEUROSURGEON",
+    "branch": "HM CDC",
+    "opdDays": "MON TO SATURDAY",
+    "time": "02:00 PM - 09:00 PM",
+    "fee": "2500/-",
+    "photo": null
+  },
+  {
+    "id": 109,
+    "name": "DR SUNILA AYUB",
+    "spec": "PLASTIC SURGEON",
+    "branch": "HM CDC",
+    "opdDays": "MON TO SATURDAY",
+    "time": "05:00 PM - 07:00 PM",
+    "fee": "2500/-",
+    "photo": null
+  },
+  {
+    "id": 110,
+    "name": "DR MOMINA ASFANDYAR",
+    "spec": "PSYCHIATRIST",
+    "branch": "HM CDC",
+    "opdDays": "MON TO SATURDAY",
+    "time": "05:00 PM - 08:00 PM",
+    "fee": "3000/-",
+    "photo": null
+  },
+  {
+    "id": 111,
+    "name": "DR ADNAN KHAN",
+    "spec": "RADIOLOGIST",
+    "branch": "HM CDC",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "08:00 AM - 10:00 PM",
+    "fee": "3500/-",
+    "photo": null
+  },
+  {
+    "id": 112,
+    "name": "DR TAHIR",
+    "spec": "PHYSIOTHERAPIST",
+    "branch": "HM CDC",
+    "opdDays": "",
+    "time": "",
+    "fee": "",
+    "photo": null
+  },
+  {
+    "id": 113,
+    "name": "DR HASEEB UR REHMAN",
+    "spec": "DIETITIAN",
+    "branch": "HM CDC",
+    "opdDays": "MONDAY TO SATURDAY",
+    "time": "12:00 PM - 09:00 PM",
+    "fee": "3000/-",
+    "photo": null
+  }
+]

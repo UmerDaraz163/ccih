@@ -1,0 +1,121 @@
+.doc-modal__overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+  z-index: 1000;
+}
+
+.doc-modal__panel {
+  width: min(760px, 100%);
+  padding: 22px 20px;
+  position: relative;
+  border: 1px solid var(--border);
+}
+
+.doc-modal__close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--white);
+  cursor: pointer;
+  font-size: 22px;
+  line-height: 1;
+  color: var(--text);
+}
+.doc-modal__close:hover {
+  border-color: var(--navy);
+}
+
+.doc-modal__head {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 16px;
+  align-items: center;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.doc-modal__avatar {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background: #dde3ee;
+  border: 3px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 56px;
+  overflow: hidden;
+}
+.doc-modal__avatar-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.doc-modal__name {
+  margin: 0 0 6px;
+  color: var(--navy);
+  font-weight: 900;
+  font-size: 20px;
+}
+.doc-modal__spec {
+  margin: 0 0 4px;
+  color: var(--red);
+  font-weight: 800;
+  font-size: 13px;
+}
+.doc-modal__branch {
+  margin: 0;
+  color: var(--subtext);
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.doc-modal__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 16px;
+}
+.doc-modal__item {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 12px;
+  background: var(--light-bg);
+}
+.doc-modal__item strong {
+  display: block;
+  color: var(--navy);
+  font-size: 12px;
+  margin-bottom: 6px;
+}
+.doc-modal__item span {
+  display: block;
+  color: var(--text);
+  font-weight: 800;
+  font-size: 12px;
+}
+
+@media (max-width: 620px) {
+  .doc-modal__head {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .doc-modal__avatar {
+    margin: 0 auto;
+  }
+  .doc-modal__grid {
+    grid-template-columns: 1fr;
+  }
+}
+

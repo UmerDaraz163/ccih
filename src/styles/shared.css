@@ -1,0 +1,301 @@
+/* ============================================
+   SHARED UI COMPONENT STYLES
+   ============================================ */
+
+/* ── Section Wrapper ── */
+.section {
+  padding: 72px 0;
+}
+.section--gray {
+  background: var(--light-bg);
+}
+.section-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* -- Top Ticker -- */
+.top-ticker {
+  background: var(--navy);
+  color: var(--white);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  height: var(--top-ticker-height);
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  position: sticky;
+  top: 0;
+  z-index: 1100;
+}
+.top-ticker__track {
+  display: block;
+  width: 100%;
+  white-space: nowrap;
+  text-align: center;
+}
+.top-ticker__item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 0 24px;
+}
+.top-ticker__item a {
+  color: inherit;
+  text-decoration: none;
+}
+.top-ticker__item a:hover,
+.top-ticker__item a:focus-visible {
+  text-decoration: underline;
+}
+.top-ticker__contact {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin: 0;
+  color: inherit;
+  vertical-align: middle;
+  font-size: 14px;
+}
+.top-ticker__contact svg {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 18px;
+}
+.top-ticker__service { font-weight: 700; }
+
+@media (max-width: 600px) {
+  .top-ticker__item { padding: 0 10px; }
+  .top-ticker__contact { gap: 4px; font-size: 11px; }
+  .top-ticker__contact svg { width: 15px; height: 15px; flex-basis: 15px; }
+}
+@keyframes topTickerMove {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-100%); }
+}
+
+/* ── Section Labels / Titles ── */
+.section-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--red);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+.section-title {
+  font-family: var(--font-head);
+  font-size: 1.75rem;
+  color: var(--navy);
+  line-height: 1.3;
+  margin-bottom: 16px;
+}
+.section-text {
+  color: var(--subtext);
+  line-height: 1.8;
+  font-size: 15px;
+  max-width: 600px;
+}
+
+/* ── Buttons ── */
+.btn-primary {
+  display: inline-block;
+  background: linear-gradient(135deg, var(--navy), var(--red));
+  color: var(--white);
+  border: none;
+  border-radius: 30px;
+  padding: 13px 30px;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: var(--font-body);
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(192,25,44,0.3);
+}
+
+.btn-outline {
+  display: inline-block;
+  background: transparent;
+  color: var(--navy);
+  border: 2px solid var(--navy);
+  border-radius: 30px;
+  padding: 11px 28px;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: var(--font-body);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.btn-outline:hover {
+  background: var(--navy);
+  color: var(--white);
+}
+
+/* ── Page Banner ── */
+.page-banner {
+  background: linear-gradient(135deg, var(--navy) 0%, #2a3d7a 60%, var(--red) 100%);
+  position: relative;
+  height: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.page-banner::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none'%3E%3Cg fill='%23ffffff' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+.page-banner h1 {
+  font-family: var(--font-head);
+  font-size: 2.1rem;
+  color: var(--white);
+  position: relative;
+  z-index: 1;
+}
+.breadcrumb {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  color: rgba(255,255,255,0.75);
+  font-size: 13px;
+  margin-top: 8px;
+  position: relative;
+  z-index: 1;
+}
+.breadcrumb span { color: var(--white); }
+
+/* ── Card ── */
+.card {
+  background: var(--white);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+/* ── Form Inputs ── */
+.input {
+  border: 1.5px solid var(--border);
+  border-radius: 30px;
+  padding: 12px 20px;
+  font-family: var(--font-body);
+  font-size: 14px;
+  color: var(--text);
+  outline: none;
+  transition: border-color 0.2s;
+  width: 100%;
+  background: var(--white);
+}
+.input:focus { border-color: var(--navy); }
+
+/* ── Floating Buttons ── */
+.float-btns {
+  position: fixed;
+  right: 20px;
+  bottom: 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  z-index: 999;
+}
+.float-btn {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  border: none;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+  transition: transform 0.2s;
+}
+.float-btn:hover { transform: scale(1.1); }
+.float-btn--phone    { background: var(--navy); color: var(--white); }
+.float-btn--whatsapp { background: #25d366;     color: var(--white); }
+
+/* WhatsApp floating pill */
+.float-whatsapp {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: #25d366;
+  color: var(--white);
+  border-radius: 999px;
+  padding: 8px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.float-whatsapp:hover {
+  transform: scale(1.04);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.18);
+}
+.float-whatsapp__icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255,255,255,0.15);
+}
+.float-whatsapp__icon svg { display: block; }
+.float-whatsapp__label {
+  display: none;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  white-space: nowrap;
+}
+
+/* ── Responsive Helpers ── */
+@media (max-width: 768px) {
+  .section {
+    padding: 56px 0;
+  }
+
+  .section-inner {
+    padding: 0 1rem;
+  }
+
+  .section-title { font-size: 1.5rem; }
+  .page-banner {
+    height: 160px;
+    padding: 0 1rem;
+  }
+
+  .page-banner h1 { font-size: 1.55rem; text-align: center; }
+  .page-banner .breadcrumb { text-align: center; flex-wrap: wrap; justify-content: center; }
+  .float-whatsapp__label { font-size: 12px; }
+}
+
+@media (max-width: 520px) {
+  .section {
+    padding: 48px 0;
+  }
+
+  .section-title {
+    font-size: 1.35rem;
+  }
+
+  .page-banner {
+    height: 140px;
+  }
+
+  .page-banner h1 {
+    font-size: 1.35rem;
+  }
+}

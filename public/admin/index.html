@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>CCIH Admin</title>
+  <link rel="icon" href="../favicon.ico" />
+  <link rel="stylesheet" href="admin.css" />
+</head>
+<body>
+  <!-- Login -->
+  <section id="login-view" class="login" hidden>
+    <form id="login-form" class="login__card" autocomplete="on">
+      <img src="logo.png" alt="CCIH" class="login__logo" />
+      <h1>Admin Dashboard</h1>
+      <p class="muted">Sign in to manage doctors, jobs and website pictures.</p>
+      <label>Username<input name="username" autocomplete="username" required /></label>
+      <label>Password<input name="password" type="password" autocomplete="current-password" required /></label>
+      <p class="local-hint" id="local-hint" hidden>Local test mode — sign in with <b>admin</b> / <b>admin123</b></p>
+      <p class="form-error" id="login-error" hidden></p>
+      <button class="btn btn--primary" type="submit">Sign in</button>
+    </form>
+  </section>
+
+  <!-- App -->
+  <div id="app-view" hidden>
+    <header class="topbar">
+      <div class="topbar__brand">
+        <img src="logo.png" alt="" />
+        <span>Admin</span>
+      </div>
+      <nav class="tabs" role="tablist">
+        <button class="tab" data-tab="doctors" role="tab">Doctors</button>
+        <button class="tab" data-tab="jobs" role="tab">Jobs</button>
+        <button class="tab" data-tab="gallery" role="tab">Gallery</button>
+        <button class="tab" data-tab="images" role="tab">Site Images</button>
+        <button class="tab" data-tab="settings" role="tab">Settings</button>
+      </nav>
+      <div class="topbar__actions">
+        <a href="../" target="_blank" rel="noopener" class="btn btn--ghost">View site ↗</a>
+        <button id="logout-btn" class="btn btn--ghost">Log out</button>
+      </div>
+    </header>
+
+    <main class="main">
+      <!-- Doctors -->
+      <section id="tab-doctors" class="panel" hidden>
+        <div class="toolbar">
+          <div>
+            <h2>Doctors <span class="count" id="doctor-count"></span></h2>
+            <p class="muted">Changes go live on the website immediately.</p>
+          </div>
+          <div class="toolbar__right">
+            <input type="search" id="doctor-search" placeholder="Search name, specialty, branch…" />
+            <select id="doctor-branch-filter"><option value="">All branches</option></select>
+            <button class="btn btn--primary" id="add-doctor">+ Add doctor</button>
+          </div>
+        </div>
+        <div class="list" id="doctor-list"></div>
+      </section>
+
+      <!-- Jobs -->
+      <section id="tab-jobs" class="panel" hidden>
+        <div class="toolbar">
+          <div>
+            <h2>Job listings <span class="count" id="job-count"></span></h2>
+            <p class="muted">Shown on the Careers page in this order.</p>
+          </div>
+          <div class="toolbar__right">
+            <button class="btn btn--primary" id="add-job">+ Add job</button>
+          </div>
+        </div>
+        <div class="list" id="job-list"></div>
+      </section>
+
+      <!-- Gallery -->
+      <section id="tab-gallery" class="panel" hidden>
+        <div class="where">
+          <div class="where__icon" aria-hidden="true">📍</div>
+          <div class="where__text">
+            <strong>These photos appear on the website at: About → Hospital Tour</strong>
+            <span>They show in the same order as below: 4 per row, left to right (2 per row on phones). The caption is shown under each photo. Doctor photos are separate and managed in the Doctors tab.</span>
+          </div>
+          <a class="btn" href="../#about-gallery" target="_blank" rel="noopener">Open Hospital Tour page ↗</a>
+        </div>
+        <div class="toolbar">
+          <div>
+            <h2>Hospital Tour photos <span class="count" id="gallery-count"></span></h2>
+            <p class="muted">New photos are added at the end. Use ◀ ▶ to change a photo's position.</p>
+          </div>
+          <div class="toolbar__right">
+            <span class="muted" id="gallery-progress" hidden></span>
+            <input type="file" id="gallery-files" accept="image/jpeg,image/png,image/webp,image/gif" multiple hidden />
+            <button class="btn btn--primary" id="add-photos">+ Add photos</button>
+          </div>
+        </div>
+        <div class="gallery-grid" id="gallery-grid"></div>
+      </section>
+
+      <!-- Site images -->
+      <section id="tab-images" class="panel" hidden>
+        <div class="where">
+          <div class="where__icon" aria-hidden="true">🖼️</div>
+          <div class="where__text">
+            <strong>All other pictures on the website, grouped by page</strong>
+            <span>Each card says exactly where the picture appears. <b>Replace</b> puts your photo in that spot; <b>Reset to original</b> brings back the first picture. Hospital Tour photos are in the Gallery tab and doctor photos in the Doctors tab.</span>
+          </div>
+        </div>
+        <div class="toolbar">
+          <div>
+            <h2>Site images <span class="count" id="images-count"></span></h2>
+            <p class="muted">Changes go live on the website immediately.</p>
+          </div>
+          <div class="toolbar__right">
+            <input type="search" id="images-search" placeholder="Search e.g. ICU, slideshow, cardiology…" />
+            <select id="images-filter">
+              <option value="">All pictures</option>
+              <option value="changed">Replaced only</option>
+              <option value="original">Original only</option>
+            </select>
+          </div>
+        </div>
+        <div id="images-groups"></div>
+      </section>
+
+      <!-- Settings -->
+      <section id="tab-settings" class="panel" hidden>
+        <div class="settings-grid">
+          <form id="password-form" class="card">
+            <h3>Change login</h3>
+            <label>Username<input name="username" id="settings-username" autocomplete="username" required /></label>
+            <label>Current password<input name="current" type="password" autocomplete="current-password" required /></label>
+            <label>New password <small class="muted">(min. 10 characters)</small><input name="new" type="password" minlength="10" autocomplete="new-password" required /></label>
+            <label>Confirm new password<input name="confirm" type="password" minlength="10" autocomplete="new-password" required /></label>
+            <button class="btn btn--primary" type="submit">Update login</button>
+          </form>
+          <div class="card">
+            <h3>Backup</h3>
+            <p class="muted">Download the current data as JSON files. The server also keeps the last 50 versions of each automatically, in the <code>ccih-data/backups</code> folder.</p>
+            <div class="row-gap">
+              <button class="btn" id="download-doctors">Download doctors.json</button>
+              <button class="btn" id="download-jobs">Download jobs.json</button>
+              <button class="btn" id="download-gallery">Download gallery.json</button>
+              <button class="btn" id="download-images">Download images.json</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Editor drawer -->
+  <div id="drawer" class="drawer" hidden>
+    <div class="drawer__backdrop" data-close></div>
+    <form id="editor" class="drawer__panel" novalidate>
+      <header class="drawer__head">
+        <h3 id="editor-title">Edit</h3>
+        <button type="button" class="icon-btn" data-close aria-label="Close">✕</button>
+      </header>
+      <div class="drawer__body" id="editor-body"></div>
+      <footer class="drawer__foot">
+        <p class="form-error" id="editor-error" hidden></p>
+        <button type="button" class="btn" data-close>Cancel</button>
+        <button type="submit" class="btn btn--primary" id="editor-save">Save</button>
+      </footer>
+    </form>
+  </div>
+
+  <div id="toast" class="toast" hidden></div>
+
+  <script src="admin.js"></script>
+</body>
+</html>

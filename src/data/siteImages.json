@@ -1,0 +1,479 @@
+[
+  {
+    "key": "logo",
+    "group": "Whole site",
+    "label": "Hospital logo",
+    "usedOn": "Top header and footer on every page",
+    "default": "/site/logo.png",
+    "page": "home",
+    "hint": "PNG with transparent background works best"
+  },
+  {
+    "key": "home-slide-1",
+    "group": "Home page",
+    "label": "Slideshow — slide 1",
+    "usedOn": "Home page, big slideshow at the top (first slide)",
+    "default": "/site/photo-reception.jpeg",
+    "page": "home",
+    "hint": "Wide landscape photo (e.g. 1920×900)"
+  },
+  {
+    "key": "home-slide-2",
+    "group": "Home page",
+    "label": "Slideshow — slide 2",
+    "usedOn": "Home page, big slideshow at the top (second slide)",
+    "default": "/site/photo-waiting-area.jpeg",
+    "page": "home",
+    "hint": "Wide landscape photo (e.g. 1920×900)"
+  },
+  {
+    "key": "home-service-inpatient",
+    "group": "Home page",
+    "label": "In-Patient Services card",
+    "usedOn": "Home page, \"In-Patient & Out-Patient Care\" section, left card",
+    "default": "/site/photo-ot.jpeg",
+    "page": "home",
+    "hint": "Landscape photo (e.g. 1200×800)"
+  },
+  {
+    "key": "home-service-outpatient",
+    "group": "Home page",
+    "label": "Out-Patient Services card",
+    "usedOn": "Home page, \"In-Patient & Out-Patient Care\" section, right card",
+    "default": "/site/photo-waiting-area.jpeg",
+    "page": "home",
+    "hint": "Landscape photo (e.g. 1200×800)"
+  },
+  {
+    "key": "home-commitment-1",
+    "group": "Home page",
+    "label": "Our Commitment — tall photo",
+    "usedOn": "Home page, \"Our Commitment For A Better World\" section, tall photo on the left",
+    "default": "/site/photo-ot.jpeg",
+    "page": "home",
+    "hint": "Tall portrait photo (e.g. 800×1000)"
+  },
+  {
+    "key": "home-commitment-2",
+    "group": "Home page",
+    "label": "Our Commitment — top photo",
+    "usedOn": "Home page, \"Our Commitment For A Better World\" section, top right photo",
+    "default": "/site/photo-ward.jpeg",
+    "page": "home",
+    "hint": "Landscape photo (e.g. 1200×800)"
+  },
+  {
+    "key": "home-commitment-3",
+    "group": "Home page",
+    "label": "Our Commitment — bottom photo",
+    "usedOn": "Home page, \"Our Commitment For A Better World\" section, bottom right photo",
+    "default": "/site/photo-nicu.jpeg",
+    "page": "home",
+    "hint": "Landscape photo (e.g. 1200×800)"
+  },
+  {
+    "key": "about-intro",
+    "group": "About Us page",
+    "label": "Introduction photo",
+    "usedOn": "About Us page, next to the introduction text",
+    "default": "/site/photo-wellness.jpeg",
+    "page": "about-us",
+    "hint": "Landscape photo (e.g. 1200×800)"
+  },
+  {
+    "key": "about-second",
+    "group": "About Us page",
+    "label": "Second section photo",
+    "usedOn": "About Us page, lower section",
+    "default": "/site/photo-facilities.jpeg",
+    "page": "about-us",
+    "hint": "Landscape photo (e.g. 1200×800)"
+  },
+  {
+    "key": "vision-main",
+    "group": "Vision & Mission page",
+    "label": "Main photo",
+    "usedOn": "Vision & Mission page, next to the text",
+    "default": "/site/photo-facilities.jpeg",
+    "page": "about-vision-mission",
+    "hint": "Landscape photo (e.g. 1200×800)"
+  },
+  {
+    "key": "services-inpatient",
+    "group": "Our Services page",
+    "label": "In-Patient Services photo",
+    "usedOn": "Our Services page, In-Patient Services block",
+    "default": "/site/photo-ward.jpeg",
+    "page": "services",
+    "hint": "Landscape photo (e.g. 1200×800)"
+  },
+  {
+    "key": "services-outpatient",
+    "group": "Our Services page",
+    "label": "Out-Patient Services photo",
+    "usedOn": "Our Services page, Out-Patient Services block",
+    "default": "/site/photo-waiting-area.jpeg",
+    "page": "services",
+    "hint": "Landscape photo (e.g. 1200×800)"
+  },
+  {
+    "key": "inpatient-ot",
+    "group": "In-Patient Services page",
+    "label": "Surgical (OT)",
+    "usedOn": "In-Patient Services page, \"Surgical (OT)\" card",
+    "default": "/site/photo-ot.jpeg",
+    "page": "services-inpatient",
+    "hint": "Landscape photo (e.g. 1200×800)"
+  },
+  {
+    "key": "inpatient-er",
+    "group": "In-Patient Services page",
+    "label": "Emergency Room (ER)",
+    "usedOn": "In-Patient Services page, \"Emergency Room (ER) — 24/7\" card",
+    "default": "/site/photo-reception.jpeg",
+    "page": "services-inpatient",
+    "hint": "Landscape photo (e.g. 1200×800)"
+  },
+  {
+    "key": "inpatient-icu",
+    "group": "In-Patient Services page",
+    "label": "Intensive Care Unit (ICU)",
+    "usedOn": "In-Patient Services page, \"Intensive Care Unit (ICU)\" card",
+    "default": "/site/photo-ward.jpeg",
+    "page": "services-inpatient",
+    "hint": "Landscape photo (e.g. 1200×800)"
+  },
+  {
+    "key": "inpatient-nicu",
+    "group": "In-Patient Services page",
+    "label": "Neonatal ICU (NICU)",
+    "usedOn": "In-Patient Services page, \"Neonatal Intensive Care Unit (NICU)\" card",
+    "default": "/site/photo-nicu.jpeg",
+    "page": "services-inpatient",
+    "hint": "Landscape photo (e.g. 1200×800)"
+  },
+  {
+    "key": "inpatient-daycare",
+    "group": "In-Patient Services page",
+    "label": "Day Care Procedure",
+    "usedOn": "In-Patient Services page, \"Day Care Procedure\" card",
+    "default": "/site/photo-day-care.jpeg",
+    "page": "services-inpatient",
+    "hint": "Landscape photo (e.g. 1200×800)"
+  },
+  {
+    "key": "inpatient-nutrition",
+    "group": "In-Patient Services page",
+    "label": "Nutritional Cafe",
+    "usedOn": "In-Patient Services page, \"In House Nutritional Cafe\" card",
+    "default": "/site/photo-nutrition.jpeg",
+    "page": "services-inpatient",
+    "hint": "Landscape photo (e.g. 1200×800)"
+  },
+  {
+    "key": "outpatient-main",
+    "group": "Out-Patient Services page",
+    "label": "Main photo",
+    "usedOn": "Out-Patient Services page, main photo",
+    "default": "/site/photo-waiting-area.jpeg",
+    "page": "services-outpatient",
+    "hint": "Landscape photo (e.g. 1200×800)"
+  },
+  {
+    "key": "news-1",
+    "group": "News & Events page",
+    "label": "Ministry meeting — photo 1",
+    "usedOn": "News & Events page, Ministry of Health meeting story (left photo)",
+    "default": "/site/news-ministry-1.jpeg",
+    "page": "about-news-events",
+    "hint": "Landscape photo (e.g. 1200×800)"
+  },
+  {
+    "key": "news-2",
+    "group": "News & Events page",
+    "label": "Ministry meeting — photo 2",
+    "usedOn": "News & Events page, Ministry of Health meeting story (right photo)",
+    "default": "/site/news-ministry-2.jpeg",
+    "page": "about-news-events",
+    "hint": "Landscape photo (e.g. 1200×800)"
+  },
+  {
+    "key": "specialty-default",
+    "group": "Specialty pictures",
+    "label": "Default specialty picture",
+    "usedOn": "Specialties page, for any specialty that has no picture of its own",
+    "default": "/site/photo-reception.jpeg",
+    "page": "specialties",
+    "hint": "Landscape photo (e.g. 1200×800)"
+  },
+  {
+    "key": "specialty-allergist",
+    "group": "Specialty pictures",
+    "label": "Allergist And Immunologist",
+    "usedOn": "Specialties page: Allergist And Immunologist",
+    "default": "/specialties/Allergist.jfif",
+    "page": "specialties",
+    "hint": "Square or landscape picture"
+  },
+  {
+    "key": "specialty-audiometry",
+    "group": "Specialty pictures",
+    "label": "Audiometry",
+    "usedOn": "Specialties page: Audiometry",
+    "default": "/specialties/audiometry.jfif",
+    "page": "specialties",
+    "hint": "Square or landscape picture"
+  },
+  {
+    "key": "specialty-cardiology",
+    "group": "Specialty pictures",
+    "label": "Cardiology",
+    "usedOn": "Specialties page: Cardiology",
+    "default": "/specialties/cardiology.jpg",
+    "page": "specialties",
+    "hint": "Square or landscape picture"
+  },
+  {
+    "key": "specialty-chiropractor",
+    "group": "Specialty pictures",
+    "label": "Chiropractor",
+    "usedOn": "Specialties page: Chiropractor",
+    "default": "/specialties/CHIROPRACTOR.jfif",
+    "page": "specialties",
+    "hint": "Square or landscape picture"
+  },
+  {
+    "key": "specialty-daibatologist",
+    "group": "Specialty pictures",
+    "label": "Consultant Diabetologist / Internal Medicine",
+    "usedOn": "Specialties page: Consultant Diabetologist, Internal Medicine",
+    "default": "/specialties/daibatologist.jfif",
+    "page": "specialties",
+    "hint": "Square or landscape picture"
+  },
+  {
+    "key": "specialty-dentistry",
+    "group": "Specialty pictures",
+    "label": "Dentistry",
+    "usedOn": "Specialties page: Dentistry",
+    "default": "/specialties/dentistry.jfif",
+    "page": "specialties",
+    "hint": "Square or landscape picture"
+  },
+  {
+    "key": "specialty-dermatology",
+    "group": "Specialty pictures",
+    "label": "Dermatology",
+    "usedOn": "Specialties page: Dermatology",
+    "default": "/specialties/dermatology.jfif",
+    "page": "specialties",
+    "hint": "Square or landscape picture"
+  },
+  {
+    "key": "specialty-dibe",
+    "group": "Specialty pictures",
+    "label": "Dibe",
+    "usedOn": "Specialties page: Dibe",
+    "default": "/specialties/dibe.png",
+    "page": "specialties",
+    "hint": "Square or landscape picture"
+  },
+  {
+    "key": "specialty-diet-nutrition",
+    "group": "Specialty pictures",
+    "label": "Diet & Nutrition",
+    "usedOn": "Specialties page: Diet & Nutrition",
+    "default": "/specialties/diet & nutrition.jfif",
+    "page": "specialties",
+    "hint": "Square or landscape picture"
+  },
+  {
+    "key": "specialty-endocrinologist",
+    "group": "Specialty pictures",
+    "label": "Endocrinologist",
+    "usedOn": "Specialties page: Endocrinologist",
+    "default": "/specialties/ENDOCRINOLOGIST.jfif",
+    "page": "specialties",
+    "hint": "Square or landscape picture"
+  },
+  {
+    "key": "specialty-ent",
+    "group": "Specialty pictures",
+    "label": "Ent",
+    "usedOn": "Specialties page: Ent; Home page \"Our Expertise\" cards: ENT surgery",
+    "default": "/specialties/ENT.jfif",
+    "page": "specialties",
+    "hint": "Square or landscape picture"
+  },
+  {
+    "key": "specialty-gastroenterology",
+    "group": "Specialty pictures",
+    "label": "Gastroenterology",
+    "usedOn": "Specialties page: Gastroenterology; Home page \"Our Expertise\" cards: Gastro surgery",
+    "default": "/specialties/Gastroenterology.jfif",
+    "page": "specialties",
+    "hint": "Square or landscape picture"
+  },
+  {
+    "key": "specialty-general-surgery",
+    "group": "Specialty pictures",
+    "label": "General Surgery",
+    "usedOn": "Specialties page: General Surgery; Home page \"Our Expertise\" cards: General surgery, Bariatic Surgery",
+    "default": "/specialties/General Surgery.jfif",
+    "page": "specialties",
+    "hint": "Square or landscape picture"
+  },
+  {
+    "key": "specialty-gynecology",
+    "group": "Specialty pictures",
+    "label": "Gynecology",
+    "usedOn": "Specialties page: Gynecology; Home page \"Our Expertise\" cards: Gynae Surgery",
+    "default": "/specialties/Gynecology.jfif",
+    "page": "specialties",
+    "hint": "Square or landscape picture"
+  },
+  {
+    "key": "specialty-neonatologist",
+    "group": "Specialty pictures",
+    "label": "Neonatologist",
+    "usedOn": "Specialties page: Neonatologist",
+    "default": "/specialties/NEONATOLOGIST.jfif",
+    "page": "specialties",
+    "hint": "Square or landscape picture"
+  },
+  {
+    "key": "specialty-neurology",
+    "group": "Specialty pictures",
+    "label": "Neurology / Neurosurgery",
+    "usedOn": "Specialties page: Neurology / Neurosurgery; Home page \"Our Expertise\" cards: Neuro Surgery",
+    "default": "/specialties/Neurology.jfif",
+    "page": "specialties",
+    "hint": "Square or landscape picture"
+  },
+  {
+    "key": "specialty-oncology",
+    "group": "Specialty pictures",
+    "label": "Oncology",
+    "usedOn": "Specialties page: Oncology",
+    "default": "/specialties/Oncology.jfif",
+    "page": "specialties",
+    "hint": "Square or landscape picture"
+  },
+  {
+    "key": "specialty-orthopedics",
+    "group": "Specialty pictures",
+    "label": "Orthopedics",
+    "usedOn": "Specialties page: Orthopedics; Home page \"Our Expertise\" cards: Orthopedic Surgery",
+    "default": "/specialties/Orthopedics.jfif",
+    "page": "specialties",
+    "hint": "Square or landscape picture"
+  },
+  {
+    "key": "specialty-pathologist",
+    "group": "Specialty pictures",
+    "label": "Pathologist",
+    "usedOn": "Specialties page: Pathologist",
+    "default": "/specialties/PATHOLOGIST.jfif",
+    "page": "specialties",
+    "hint": "Square or landscape picture"
+  },
+  {
+    "key": "specialty-pediatrics",
+    "group": "Specialty pictures",
+    "label": "Pediatrics",
+    "usedOn": "Specialties page: Pediatrics; Home page \"Our Expertise\" cards: Pediatric Surgery",
+    "default": "/specialties/Pediatrics.jfif",
+    "page": "specialties",
+    "hint": "Square or landscape picture"
+  },
+  {
+    "key": "specialty-phycologist",
+    "group": "Specialty pictures",
+    "label": "Phycologist",
+    "usedOn": "Specialties page: Phycologist",
+    "default": "/specialties/PHYCOLOGIST.jfif",
+    "page": "specialties",
+    "hint": "Square or landscape picture"
+  },
+  {
+    "key": "specialty-plastic-surgery",
+    "group": "Specialty pictures",
+    "label": "Plastic Surgery",
+    "usedOn": "Specialties page: Plastic Surgery; Home page \"Our Expertise\" cards: Plastic Surgery",
+    "default": "/specialties/Plastic Surgery.jfif",
+    "page": "specialties",
+    "hint": "Square or landscape picture"
+  },
+  {
+    "key": "specialty-psychiatry",
+    "group": "Specialty pictures",
+    "label": "Psychiatry",
+    "usedOn": "Specialties page: Psychiatry",
+    "default": "/specialties/Psychiatry.jfif",
+    "page": "specialties",
+    "hint": "Square or landscape picture"
+  },
+  {
+    "key": "specialty-psychology-speech",
+    "group": "Specialty pictures",
+    "label": "Psychology / Speech",
+    "usedOn": "Specialties page: Psychology / Speech",
+    "default": "/specialties/Psychology  Speech.jfif",
+    "page": "specialties",
+    "hint": "Square or landscape picture"
+  },
+  {
+    "key": "specialty-pulmonology",
+    "group": "Specialty pictures",
+    "label": "Pulmonology",
+    "usedOn": "Specialties page: Pulmonology",
+    "default": "/specialties/Pulmonology.jfif",
+    "page": "specialties",
+    "hint": "Square or landscape picture"
+  },
+  {
+    "key": "specialty-pumonoligist",
+    "group": "Specialty pictures",
+    "label": "Pumonoligist",
+    "usedOn": "Specialties page: Pumonoligist",
+    "default": "/specialties/PUMONOLIGIST.jfif",
+    "page": "specialties",
+    "hint": "Square or landscape picture"
+  },
+  {
+    "key": "specialty-radiology",
+    "group": "Specialty pictures",
+    "label": "Radiology",
+    "usedOn": "Specialties page: Radiology",
+    "default": "/specialties/Radiology.jfif",
+    "page": "specialties",
+    "hint": "Square or landscape picture"
+  },
+  {
+    "key": "specialty-rheumatologist",
+    "group": "Specialty pictures",
+    "label": "Rheumatologist",
+    "usedOn": "Specialties page: Rheumatologist",
+    "default": "/specialties/RHEUMATOLOGIST.jfif",
+    "page": "specialties",
+    "hint": "Square or landscape picture"
+  },
+  {
+    "key": "specialty-urogolist-and-infertility",
+    "group": "Specialty pictures",
+    "label": "Urogolist And Infertility",
+    "usedOn": "Specialties page: Urogolist And Infertility",
+    "default": "/specialties/UROGOLIST AND INFERTILITY.jfif",
+    "page": "specialties",
+    "hint": "Square or landscape picture"
+  },
+  {
+    "key": "specialty-urology",
+    "group": "Specialty pictures",
+    "label": "Urology",
+    "usedOn": "Specialties page: Urology; Home page \"Our Expertise\" cards: Urology",
+    "default": "/specialties/Urology.jfif",
+    "page": "specialties",
+    "hint": "Square or landscape picture"
+  }
+]

@@ -1,0 +1,107 @@
+/* ── Contact Page ── */
+.contact__layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+}
+.contact__intro { margin-bottom: 32px; }
+
+/* Info items */
+.contact__info-list { display: flex; flex-direction: column; gap: 20px; }
+.contact__info-item {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  color: inherit;
+}
+.contact__info-item--link {
+  border-radius: var(--radius-md);
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+.contact__info-item--link:hover,
+.contact__info-item--link:focus-visible {
+  color: var(--red);
+  outline: none;
+  transform: translateX(3px);
+}
+.contact__info-item--link:hover .contact__info-icon,
+.contact__info-item--link:focus-visible .contact__info-icon {
+  background: var(--red);
+  color: var(--white);
+}
+.contact__info-icon {
+  width: 44px;
+  height: 44px;
+  background: var(--light-bg);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--red);
+  flex-shrink: 0;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+.contact__info-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--navy);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+}
+.contact__info-value { font-size: 14px; color: var(--subtext); }
+.contact__info-item--link:hover .contact__info-value,
+.contact__info-item--link:focus-visible .contact__info-value {
+  color: var(--red);
+}
+
+/* Form */
+.contact__form { padding: 36px; }
+.contact__form-title {
+  font-family: var(--font-head);
+  font-size: 1.4rem;
+  color: var(--navy);
+  margin-bottom: 24px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--border);
+}
+.contact__form-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.contact__field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: var(--navy);
+  font-size: 12px;
+  font-weight: 700;
+}
+.contact__field em {
+  color: var(--subtext);
+  font-style: normal;
+  font-weight: 400;
+}
+.contact__textarea {
+  border-radius: 16px;
+  resize: vertical;
+}
+.contact__submit { margin-top: 4px; }
+
+/* Map */
+.contact__map {
+  height: 320px;
+  background: #e8ecf5;
+  border-top: 1px solid var(--border);
+}
+.contact__map-iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+@media (max-width: 900px) {
+  .contact__layout { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,88 @@
+// src/data/healthPackages.js
+// Edit this file to add or update health packages
+
+const healthPackages = [
+  {
+    id: 1,
+    category: "Packages for Men",
+    name: "24 hour service emergency",
+    description: "Round-the-clock emergency medical care with our dedicated 7-bed emergency department.",
+    price: "AED 899",
+    emoji: "👨‍⚕️",
+    featured: true,
+  },
+  {
+    id: 2,
+    category: "Specialized Packages",
+    name: "24 Hour Indoor/Admission facilities",
+    description: "Comprehensive inpatient care with our modern 55+ bed facility and specalized units.",
+    price: "AED 499",
+    emoji: "🩸",
+    featured: true,
+  },
+  {
+    id: 3,
+    category: "Packages for Women",
+    name: "24-hour Diagnostic Services",
+    description: "Complete labortory and imaging services available around the clock for accurate diagnoses.",
+    price: "AED 799",
+    emoji: "👩‍⚕️",
+    featured: true,
+  },
+  {
+    id: 4,
+    category: "Cardiac Care",
+    name: "Cardiac Screening Package",
+    description: "Comprehensive heart health assessment to detect and prevent cardiovascular disease.",
+    price: "AED 699",
+    emoji: "🫀",
+    featured: false,
+  },
+  {
+    id: 5,
+    category: "Dental",
+    name: "Dental Wellness Package",
+    description: "Complete oral health screening and cleaning for a healthy smile.",
+    price: "AED 299",
+    emoji: "🦷",
+    featured: false,
+  },
+  {
+    id: 6,
+    category: "Urology",
+    name: "Urology Screening Package",
+    description: "As a man, your health is crucial. Regular check-ups with a urologist help you stay on top of your health.",
+    price: "AED 499",
+    emoji: "🔬",
+    featured: false,
+  },
+  {
+    id: 7,
+    category: "Maternity and Antenatal Packages",
+    name: "Pelvic Pain & Endometriosis Screening",
+    description: "Don't let pelvic pain and endometriosis affect your quality of life. Take the first step towards better health.",
+    price: "AED 599",
+    emoji: "🤰",
+    featured: false,
+  },
+  {
+    id: 8,
+    category: "Fertility",
+    name: "Fertility Package",
+    description: "Comprehensive fertility assessment for couples planning to start or grow their family.",
+    price: "AED 1,200",
+    emoji: "🧬",
+    featured: false,
+  },
+  {
+    id: 9,
+    category: "General",
+    name: "Annual Health Checkup Package",
+    description: "Your complete yearly health MOT — covering all essential tests and screenings.",
+    price: "AED 649",
+    emoji: "🩺",
+    featured: false,
+  },
+];
+
+export default healthPackages;

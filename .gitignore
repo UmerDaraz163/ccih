@@ -1,0 +1,40 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# Dependencies (reinstall with `npm install`)
+/node_modules
+/.pnp
+.pnp.js
+
+# Testing
+/coverage
+
+# Production build and the zip made from it for cPanel (rebuild with `npm run build`)
+/build
+*.zip
+
+# Generated before every build by scripts/sync-api-seed.cjs
+/public/api/seed/
+
+# Admin panel data. Live edits are stored on the server in ccih-data/ and
+# photos uploaded in /admin go to uploads/; neither belongs in the repo.
+/.local-data
+ccih-data/
+/public/uploads/*
+!/public/uploads/.htaccess
+
+# Environment files
+.env
+.env.*
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Editors and operating systems
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db

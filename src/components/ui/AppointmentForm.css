@@ -1,0 +1,42 @@
+/* ── Appointment Form ── */
+.appt-form {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 40px;
+  box-shadow: var(--shadow-lg);
+  max-width: 860px;
+  margin: 40px auto 0;
+}
+
+.appt-form__title {
+  font-family: var(--font-head);
+  font-size: 1.5rem;
+  color: var(--navy);
+  text-align: center;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.appt-form__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.appt-form__time {
+  max-width: 240px;
+}
+
+.appt-form__submit {
+  display: block;
+  margin: 24px auto 0;
+  padding: 14px 48px;
+  font-size: 15px;
+}
+
+@media (max-width: 768px) {
+  .appt-form__grid { grid-template-columns: 1fr; }
+  .appt-form { padding: 24px; }
+}

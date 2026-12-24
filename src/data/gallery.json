@@ -1,0 +1,6 @@
+[
+  { "id": 1, "src": "/gallery/hospital-facility.jpeg", "alt": "Hospital facility" },
+  { "id": 2, "src": "/gallery/hospital-services.jpeg", "alt": "Hospital services" },
+  { "id": 3, "src": "/gallery/hospital-campus.jpeg", "alt": "Hospital campus" },
+  { "id": 4, "src": "/gallery/hospital-environment.jpeg", "alt": "Hospital environment" }
+]
